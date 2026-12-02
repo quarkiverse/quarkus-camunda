@@ -24,7 +24,7 @@
   </scm>
   <properties>
     <quarkus.version>4.0.1</quarkus.version>
-    <camunda.version>8.10.10</camunda.version>
+    <camunda.version>8.10.12</camunda.version>
     <quarkus-mockserver.version>1.17.0</quarkus-mockserver.version>
   </properties>
   <dependencyManagement>
